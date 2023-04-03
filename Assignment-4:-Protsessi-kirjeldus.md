@@ -6,7 +6,7 @@
 
 Mikrofoni on praegu .NET MAUI peal keeruline tööle saada, kuna praegu puuduvad vajalikud funktsioonid selle tööle saamiseks. Katsetasime Xamarin süsteemiga mikrofoni tööle saada, aga siis tuli uueks probleemiks vananenud package'id. Teoreetiliselt on võimalik mikrofoni tööle saada .NET MAUI raamistikuga, aga see vajab päris palju vaeva.
 
-# Kõlar - Reimo
+# Kõlar
 
 Kuna .NET MAUI ise helifaile ei toeta siis selleks, et kasutada heli faile tuleb kasutada pluginat "Plugin.Maui.Audio". See annab võimaluse esitada heli .NET MAUI rakenduses.
 
