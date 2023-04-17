@@ -7,5 +7,5 @@ Kasutatakse, siis kui on vaja hoida väike kogus andmeid, sobib ideaalselt kasut
 ## Kohalik ketas
 Andmeid võib hoida ka kuskil telefonis. See sobib näiteks audio töötluse programmi puhul, kus kasutaja saaks salvestada oma töödeldud programmi ja avada seda millal kasutaja ise soovib. Meie kasutasime projektis selle meetodi näitamiseks .txt faili salvestamist ja lugemist. Backend koodi on näha failis "SecondPage.xaml.cs".
 
-### NB!
+## NB!
 Tehke kindlaks, et "AndroidManifest.xml" failis on antud luba andmete lugemiseks ja salvestamiseks.
