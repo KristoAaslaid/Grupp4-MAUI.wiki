@@ -12,11 +12,11 @@
 * Android 11 SDK
 
 ## Rakenduse installerimine ja jooksetamine(Arvuti ja emulaator):
-   Laadida alla Visual Studio Community Edition (https://visualstudio.microsoft.com/vs/community/)
-   Valida installerimisel .NET Maui instalatsiooni
-   Kui Visual Studio installitud, avada seda
-   Kloonida GitHub Repositootium(Main)
-   Kui repo kloonitud jooksutada seda kas Windows Masinal või valida Android emulator, mille peale tuleb välja popup selle installerimiseks.
+   * Laadida alla Visual Studio Community Edition (https://visualstudio.microsoft.com/vs/community/)
+   * Valida installerimisel .NET Maui instalatsiooni
+   * Kui Visual Studio installitud, avada seda
+   * Kloonida GitHub Repositootium(Main)
+   * Kui repo kloonitud jooksutada seda kas Windows Masinal või valida Android emulator, mille peale tuleb välja popup selle installerimiseks.
 
 ### Telefonis jooksutamise guide: https://learn.microsoft.com/en-us/dotnet/maui/android/device/setup
 
