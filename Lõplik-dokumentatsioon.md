@@ -18,6 +18,8 @@
    Kloonida GitHub Repositootium(Main)
    Kui repo kloonitud jooksutada seda kas Windows Masinal või valida Android emulator, mille peale tuleb välja popup selle installerimiseks.
 
+### Telefonis jooksutamise guide: https://learn.microsoft.com/en-us/dotnet/maui/android/device/setup
+
    
 
 
