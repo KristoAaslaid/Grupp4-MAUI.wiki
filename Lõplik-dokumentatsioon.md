@@ -1,4 +1,4 @@
-# Surival app
+# Survival app
   Survival app on MAUIs loodud app, mille eesmärgiks on aidata inimesel ellu jääda raskes olukorras
 
 ## Figma mockups: https://www.figma.com/file/VYFzAlVUjyZsBEUwwjVtD3/Mobiiliarendus?type=design
